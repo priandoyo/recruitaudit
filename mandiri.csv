@@ -1,0 +1,52 @@
+
+id,city,gender,age,university,technical,interview,status
+MAN019,Jakarta,Female,26,Public - UGM,74,81,accepted
+MAN039,Tanjungpinang,Male,26,Public - IPB,69,75,accepted
+MAN011,Kendari,Female,23,Public - USU,75,73,accepted
+MAN012,Surabaya,Female,27,Public - ITS,72,79,accepted
+MAN041,Palembang,Male,22,Private - Universitas Mercu Buana,68,76,rejected
+MAN034,Tanjungpinang,Female,28,Public - ITB,69,89,accepted
+MAN040,Pontianak,Male,22,Public - IPB,65,77,accepted
+MAN015,Padang,Female,22,Public - UNPAD,54,74,accepted
+MAN042,Semarang,Male,27,Private - UMM,62,78,rejected
+MAN025,Semarang,Female,27,Public - UI,91,61,accepted
+MAN048,Kupang,Male,27,Private - Petra,78,83,accepted
+MAN043,Palembang,Male,23,Private - UII,88,86,rejected
+MAN032,Pekanbaru,Female,24,Public - USU,85,75,accepted
+MAN038,Pekanbaru,Female,25,Public - UNHAS,71,80,accepted
+MAN004,Padang,Female,24,Public - ITB,79,91,accepted
+MAN023,Cirebon,Female,28,Public - UGM,70,85,accepted
+MAN001,Bogor,Female,26,Public - UNAND,89,69,accepted
+MAN009,Manado,Female,25,Public - UNDIP,79,67,accepted
+MAN045,Jayapura,Male,25,Private - Universitas Muhammadiyah,80,69,rejected
+MAN024,Medan,Female,24,Public - UNHAS,65,71,accepted
+MAN022,Samarinda,Female,22,Public - UNPAD,70,68,accepted
+MAN016,Banda Aceh,Female,24,Public - UNPAD,68,96,accepted
+MAN035,Kupang,Female,23,Public - USU,58,69,accepted
+MAN010,Jambi,Female,26,Public - UNHAS,66,59,accepted
+MAN018,Medan,Female,28,Public - USU,78,85,accepted
+MAN031,Manado,Female,25,Public - IPB,69,96,accepted
+MAN020,Denpasar,Female,22,Public - UI,69,84,accepted
+MAN005,Pontianak,Female,22,Public - UNDIP,68,77,accepted
+MAN026,Denpasar,Female,22,Public - ITB,69,83,accepted
+MAN049,Padang,Male,28,Private - Petra,80,79,accepted
+MAN017,Samarinda,Female,24,Public - UNSRI,89,71,accepted
+MAN050,Manado,Male,26,Private - Telkom University,74,68,accepted
+MAN021,Pontianak,Female,27,Public - UNAND,67,84,accepted
+MAN036,Surabaya,Female,28,Public - UNDIP,84,76,accepted
+MAN037,Semarang,Female,25,Public - UI,77,76,accepted
+MAN008,Pekanbaru,Female,26,Public - UNSRI,67,72,accepted
+MAN033,Mataram,Female,23,Public - IPB,64,75,accepted
+MAN028,Balikpapan,Female,28,Public - UNAND,87,78,accepted
+MAN046,Banjarmasin,Male,28,Private - Telkom University,56,79,accepted
+MAN003,Jakarta,Female,27,Public - UNSRI,68,86,accepted
+MAN044,Banda Aceh,Male,28,Private - Telkom University,72,89,rejected
+MAN013,Pekanbaru,Female,24,Public - USU,69,73,accepted
+MAN006,Yogyakarta,Female,23,Public - UNAIR,81,83,accepted
+MAN029,Jakarta,Female,24,Public - UNPAD,77,73,accepted
+MAN030,Sorong,Female,28,Public - ITB,80,73,accepted
+MAN047,Ternate,Male,25,Private - Universitas Trisakti,80,79,accepted
+MAN014,Manado,Female,23,Public - IPB,77,76,accepted
+MAN027,Balikpapan,Female,26,Public - UI,83,71,accepted
+MAN007,Palembang,Female,28,Public - UGM,82,62,accepted
+MAN002,Semarang,Female,23,Public - UGM,73,78,accepted
