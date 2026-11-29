@@ -1,0 +1,52 @@
+
+id,city,gender,age,university,technical,interview,status
+BCA019,Banda Aceh,Male,26,Overseas - University of Tokyo,72,64,accepted
+BCA039,Denpasar,Female,24,Overseas - University of Sydney,77,69,accepted
+BCA011,Balikpapan,Male,26,Overseas - University of Tokyo,76,78,accepted
+BCA012,Denpasar,Male,22,Overseas - University of Melbourne,83,80,accepted
+BCA041,Surabaya,Female,26,Private - UMM,78,74,rejected
+BCA034,Jakarta,Male,22,Overseas - National University of Singapore,77,80,accepted
+BCA040,Banda Aceh,Female,28,Overseas - National University of Singapore,80,81,accepted
+BCA015,Jakarta,Male,24,Overseas - University of Queensland,69,68,accepted
+BCA042,Jakarta,Female,26,Private - BINUS,93,57,rejected
+BCA025,Bandung,Male,22,Overseas - National University of Singapore,79,71,accepted
+BCA048,Bandung,Female,23,Private - Telkom University,69,98,accepted
+BCA043,Kupang,Female,25,Public - USU,66,87,rejected
+BCA032,Sorong,Male,27,Overseas - University of Manchester,63,78,accepted
+BCA038,Denpasar,Male,23,Overseas - National University of Singapore,64,90,accepted
+BCA004,Kupang,Male,25,Overseas - University of Hong Kong,70,78,accepted
+BCA023,Jayapura,Male,25,Overseas - National University of Singapore,80,65,accepted
+BCA001,Pekanbaru,Male,27,Overseas - University of Melbourne,91,77,accepted
+BCA009,Mataram,Male,28,Overseas - University of Leeds,88,75,accepted
+BCA045,Kendari,Female,26,Public - UNSRI,76,71,rejected
+BCA024,Jakarta,Male,22,Overseas - National University of Singapore,90,70,accepted
+BCA022,Ambon,Male,23,Overseas - University of Leeds,77,73,accepted
+BCA016,Balikpapan,Male,22,Overseas - University of Manchester,86,72,accepted
+BCA035,Jakarta,Male,22,Overseas - University of Toronto,75,82,accepted
+BCA010,Medan,Male,26,Overseas - University of Queensland,69,84,accepted
+BCA018,Ambon,Male,27,Overseas - Monash University,88,75,accepted
+BCA031,Sorong,Male,22,Overseas - University of Toronto,70,68,accepted
+BCA020,Bengkulu,Male,22,Overseas - University of Sydney,71,86,accepted
+BCA005,Kupang,Male,25,Overseas - University of Sydney,93,84,accepted
+BCA026,Ternate,Male,23,Overseas - University of Manchester,72,69,accepted
+BCA049,Mataram,Female,28,Private - UII,83,59,accepted
+BCA017,Jambi,Male,27,Overseas - University of Queensland,89,84,accepted
+BCA050,Cirebon,Female,24,Private - UMM,77,90,accepted
+BCA021,Bandung,Male,28,Overseas - University of Hong Kong,71,79,accepted
+BCA036,Banjarmasin,Male,22,Overseas - National University of Singapore,62,71,accepted
+BCA037,Medan,Male,25,Overseas - University of Sydney,62,59,accepted
+BCA008,Balikpapan,Male,26,Overseas - University of Melbourne,70,91,accepted
+BCA033,Jayapura,Male,22,Overseas - University of Toronto,66,82,accepted
+BCA028,Yogyakarta,Male,24,Overseas - Monash University,86,81,accepted
+BCA046,Sorong,Female,28,Private - Telkom University,74,77,accepted
+BCA003,Balikpapan,Male,25,Overseas - University of Leeds,74,73,accepted
+BCA044,Banjarmasin,Female,24,Private - Petra,64,73,rejected
+BCA013,Makassar,Male,25,Overseas - National University of Singapore,67,70,accepted
+BCA006,Kendari,Male,23,Overseas - National University of Singapore,86,69,accepted
+BCA029,Ambon,Male,23,Overseas - University of Tokyo,88,85,accepted
+BCA030,Surabaya,Male,23,Overseas - University of Queensland,77,75,accepted
+BCA047,Kupang,Female,25,Private - Universitas Trisakti,79,75,accepted
+BCA014,Banda Aceh,Male,24,Overseas - University of Queensland,81,78,accepted
+BCA027,Semarang,Male,22,Overseas - University of Manchester,73,79,accepted
+BCA007,Makassar,Male,28,Overseas - University of Leeds,82,77,accepted
+BCA002,Jakarta,Male,25,Overseas - University of Sydney,90,81,accepted
