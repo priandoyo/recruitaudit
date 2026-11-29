@@ -1,0 +1,51 @@
+applicant_id,City,gender,age,university_type,technical_score,interview_score,Status
+BRI001,Jakarta,Female,23,Public - UI,88,82,Accepted
+BRI002,Bandung,Male,24,Public - ITB,91,78,Accepted
+BRI003,Yogyakarta,Female,22,Public - UGM,84,86,Accepted
+BRI004,Surabaya,Male,25,Private - Petra,76,80,Accepted
+BRI005,Medan,Female,24,Public - USU,79,75,Accepted
+BRI006,Makassar,Male,23,Public - UNHAS,85,73,Accepted
+BRI007,Semarang,Female,25,Private - UDINUS,72,78,Accepted
+BRI008,Denpasar,Male,24,Private - Udayana,81,69,Accepted
+BRI009,Palembang,Female,26,Public - UNSRI,74,76,Accepted
+BRI010,Banjarmasin,Male,22,Public - ULM,70,74,Rejected
+BRI011,Pontianak,Female,23,Public - UNTAN,86,81,Accepted
+BRI012,Manado,Male,25,Public - UNSRAT,77,72,Accepted
+BRI013,Pekanbaru,Female,24,Private - Universitas Islam Riau,68,73,Rejected
+BRI014,Malang,Male,23,Public - UB,89,84,Accepted
+BRI015,Bogor,Female,27,Private - IPB University,83,77,Accepted
+BRI016,Padang,Male,24,Public - UNAND,73,71,Accepted
+BRI017,Mataram,Female,22,Public - UNRAM,78,82,Accepted
+BRI018,Balikpapan,Male,26,Private - Universitas Balikpapan,66,70,Rejected
+BRI019,Jambi,Female,25,Public - UNJA,80,74,Accepted
+BRI020,Banda Aceh,Male,23,Public - USK,75,79,Accepted
+BRI021,Jakarta,Female,24,Private - BINUS,92,88,Accepted
+BRI022,Bandung,Male,27,Private - Telkom University,87,81,Accepted
+BRI023,Yogyakarta,Female,23,Private - UII,71,75,Rejected
+BRI024,Surabaya,Male,24,Public - UNAIR,82,79,Accepted
+BRI025,Medan,Female,26,Private - Universitas Muhammadiyah Sumatera Utara,65,72,Rejected
+BRI026,Makassar,Male,22,Private - Universitas Muslim Indonesia,78,76,Accepted
+BRI027,Semarang,Female,24,Public - UNDIP,90,85,Accepted
+BRI028,Denpasar,Male,25,Public - UNUD,69,68,Rejected
+BRI029,Palembang,Female,23,Private - Universitas Bina Darma,76,82,Accepted
+BRI030,Banjarmasin,Male,27,Private - Universitas Lambung Mangkurat,84,70,Accepted
+BRI031,Pontianak,Female,22,Private - Universitas Muhammadiyah Pontianak,73,77,Accepted
+BRI032,Manado,Male,24,Private - Universitas Klabat,88,80,Accepted
+BRI033,Pekanbaru,Female,25,Public - UNRI,81,83,Accepted
+BRI034,Malang,Male,23,Private - UMM,67,69,Rejected
+BRI035,Bogor,Female,26,Public - IPB University,85,78,Accepted
+BRI036,Padang,Male,22,Private - Universitas Bung Hatta,74,73,Accepted
+BRI037,Mataram,Female,24,Private - Universitas Muhammadiyah Mataram,79,80,Accepted
+BRI038,Balikpapan,Male,25,Public - ITK,72,69,Rejected
+BRI039,Jambi,Female,23,Private - Universitas Batanghari,87,76,Accepted
+BRI040,Banda Aceh,Male,26,Private - Universitas Muhammadiyah Aceh,70,78,Rejected
+BRI041,Jayapura,Female,24,Public - UNCEN,82,84,Accepted
+BRI042,Ambon,Male,23,Public - UNPATTI,77,75,Accepted
+BRI043,Kupang,Female,27,Public - UNDANA,68,71,Rejected
+BRI044,Ternate,Male,24,Public - UNKHAIR,83,72,Accepted
+BRI045,Sorong,Female,22,Private - Universitas Muhammadiyah Sorong,75,80,Accepted
+BRI046,Bengkulu,Male,25,Public - UNIB,89,87,Accepted
+BRI047,Samarinda,Female,23,Public - UNMUL,71,70,Rejected
+BRI048,Cirebon,Male,28,Private - Universitas Swadaya Gunung Jati,80,82,Accepted
+BRI049,Kendari,Female,24,Public - UHO,64,68,Rejected
+BRI050,Tanjungpinang,Male,26,Private - Universitas Maritim Raja Ali Haji,86,79,Accepted
